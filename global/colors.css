@@ -1,0 +1,5 @@
+:root {
+    --primary: oklch(0.9055 0.1504 195.18);
+    --primary-bg-dark: oklch(from(var(--primary)) calc(l / 2.0) c h);
+    --primary-bg-light: oklch(from(var(--primary)) calc(l * 1.2) calc(c / 1.5) h);
+}
