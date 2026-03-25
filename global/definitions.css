@@ -1,11 +1,17 @@
 :root {
     --primary: oklch(0.9055 0.1504 195.18);
     --primary-bg-dark: oklch(from var(--primary) calc(l / 1.5) c h);
-    --primary-bg-light: oklch(from var(--primary) calc(l * 1.1) calc(c / 1.5) h);
+    --primary-bg-light: oklch(from var(--primary) calc(l * 1.5) calc(c / 3) h);
 
     --pure-bg-light: #e5e7eb;
     --pure-bg-dark: #0a0d13;
 
     --div-light: white;
     --div-dark: #191d24;
+
+    --main-title-size: 6rem;
+    --sub-title-size: 4rem;
+
+    --mobile-title-size: 4rem;
+    --mobile-sub-title-size: 3rem;
 }

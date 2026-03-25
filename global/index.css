@@ -1,0 +1,54 @@
+.content-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--primary-bg-light);
+}
+
+.header {
+    height: 60px;
+}
+
+.footer {
+    height: 60px;
+}
+
+.main-content {
+    height: calc(100vh - 120px);
+    margin: 0 15vh;
+}
+
+.circle-shape {
+    border-radius: 50%;
+    aspect-ratio: 1 / 1;
+}
+
+.square {
+    aspect-ratio: 1 / 1;
+}
+
+.title-container {
+    position: absolute;
+    bottom: 40%;
+}
+
+.main-title {
+    font-size: var(--main-title-size);
+}
+
+.sub-title {
+    font-size: var(--sub-title-size);
+}
+
+@media screen and (max-width: 768px) {
+    .main-title {
+
+        font-size: 75px;
+    }
+
+    .sub-title {
+        font-size: 50px;
+    }
+}
